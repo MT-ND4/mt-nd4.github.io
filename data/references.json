@@ -1,0 +1,290 @@
+[
+  {
+    "id": 1,
+    "organization": "Sanz-Pons et al.",
+    "title": "Effects of a Mitochondrial Genetic Variant on Sevoflurane Hypersensitivity",
+    "date": "2026",
+    "type": "Clinical & laboratory study",
+    "url": "https://doi.org/10.1097/ALN.0000000000006029",
+    "summary": "Seven affected patients; shared mtDNA haplotype and cellular respiration studies. Observational and experimental evidence, not a population risk estimate."
+  },
+  {
+    "id": 2,
+    "organization": "ASA / SPA",
+    "title": "Joint communication: severe neurologic complications following general anesthesia",
+    "date": "27 Jan 2026",
+    "type": "Professional guidance",
+    "url": "https://pedsanesthesia.org/updated-joint-communication-from-the-asa-and-spa/",
+    "summary": "Interim expert advice on risk assessment, genetic consultation, anesthetic planning and reporting."
+  },
+  {
+    "id": 3,
+    "organization": "FDA",
+    "title": "Drug safety communication: neurologic complications after general anesthesia",
+    "date": "2026",
+    "type": "Regulatory alert",
+    "url": "https://www.fda.gov/drugs/drug-alerts-and-statements/fda-alerts-health-care-providers-cases-neurologic-complications-general-anesthesia-linked-genetic",
+    "summary": "The agency is reviewing the safety signal involving sevoflurane and possible implications for other volatile anesthetics."
+  },
+  {
+    "id": 4,
+    "organization": "ESAIC / ESPA / ERN EURO-NMD / E-MIT",
+    "title": "Joint statement on anesthesia-related mitochondrial pharmacogenetic risk",
+    "date": "2026",
+    "type": "Professional guidance",
+    "url": "https://esaic.org/joint-statement-on-anaesthesia-related-mitochondrial-pharmacogenetic-risk-in-individuals-with-venezuelan-maternal-ancestry/",
+    "summary": "International guidance; 10 of 14 initially reported cases tested and carried the homoplasmic variant."
+  },
+  {
+    "id": 5,
+    "organization": "ClinVar / NCBI",
+    "title": "NC_012920.1(MT-ND4):m.11232T>C — VCV000693354",
+    "date": "2026",
+    "type": "Variant database",
+    "url": "https://www.ncbi.nlm.nih.gov/clinvar/variation/693354/",
+    "summary": "Aggregate germline classification is conflicting: one likely pathogenic and one uncertain significance submission."
+  },
+  {
+    "id": 6,
+    "organization": "MSeqDR",
+    "title": "Mitochondrial m.11232T>C knowledge portal",
+    "date": "2026",
+    "type": "Professional guidance",
+    "url": "https://www.mseqdr.org/T11232C.php",
+    "summary": "Source hub for joint genetics/testing guidance, international advisories, haplotype context and resources."
+  },
+  {
+    "id": 7,
+    "organization": "Chile Ministry of Health report",
+    "title": "Report of severe neurological complications after anesthesia",
+    "date": "Feb 2026",
+    "type": "Clinical & laboratory study",
+    "url": "https://doi.org/10.1097/ALN.0000000000005935",
+    "summary": "Early published clinical report; case ascertainment and overlap with later reports require care."
+  },
+  {
+    "id": 8,
+    "organization": "Arranz Chamorro et al.",
+    "title": "An adult case of acute encephalopathy associated with general anaesthesia and the m.11232T>C MT-ND4 variant",
+    "date": "Oct 2026",
+    "type": "Case report",
+    "url": "https://doi.org/10.1016/j.redare.2026.502103",
+    "summary": "Adult case with acute neurologic deterioration, lactate elevation and genotype confirmation."
+  },
+  {
+    "id": 9,
+    "organization": "International Journal of Molecular Sciences",
+    "title": "Fatal Anesthetic Decompensation in a Venezuelan Child with a Homoplasmic MT-ND4 m.11232T>C Variant",
+    "date": "Dec 2026",
+    "type": "Case report",
+    "url": "https://www.mdpi.com/1422-0067/27/24/11575",
+    "summary": "Retrospective reinterpretation of a fatal pediatric case; no individual functional or segregation study."
+  },
+  {
+    "id": 10,
+    "organization": "Anesthesiology",
+    "title": "Rapid Diagnostic Assay for the Sevoflurane Hypersensitivity-related Mitochondrial ND4 Variant m.11232T>C",
+    "date": "Online Nov 2026",
+    "type": "Diagnostics research",
+    "url": "https://doi.org/10.1097/ALN.0000000000006399",
+    "summary": "Publication on a rapid assay; local clinical availability/performance must be verified independently."
+  },
+  {
+    "id": 11,
+    "organization": "AEMPS",
+    "title": "Possible risk of severe neurological complications with sevoflurane",
+    "date": "30 Nov 2026",
+    "type": "Regulatory alert",
+    "url": "https://www.aemps.gob.es/informa/la-aemps-informa-sobre-un-posible-riesgo-de-complicaciones-neurologicas-graves-con-sevoflurano-en-pacientes-con-ascendencia-venezolana-por-linea-materna/",
+    "summary": "Spanish medicines agency interim precautions during European evaluation."
+  },
+  {
+    "id": 12,
+    "organization": "AANA",
+    "title": "Patient safety brief: ND4 mitochondrial variant",
+    "date": "2026",
+    "type": "Professional guidance",
+    "url": "https://www.aana.com/practice/professional-practice-manual/patient-safety-brief-anesthetic-recommendations-for-patients-of-venezuelan-descent-with-nd4-mitochondrial-mutation/",
+    "summary": "Perioperative safety considerations for anesthesia professionals."
+  },
+  {
+    "id": 13,
+    "organization": "CAS",
+    "title": "Emerging reports of severe neurologic complications: Canadian advisory",
+    "date": "Mar 2026",
+    "type": "Professional guidance",
+    "url": "https://www.cas.ca/getattachment/About-CAS/Advocacy/Emerging-Reports-of-Severe-Neurologic-Complications-Following-General-Anesthesia-in-Patients-with-Maternal-Venezuelan-Ancestry.pdf.aspx?lang=en-US",
+    "summary": "Canadian professional advisory; risk assessment and consultation."
+  },
+  {
+    "id": 14,
+    "organization": "WFSA",
+    "title": "Statement on adverse neurological outcomes in pediatric and young adult patients undergoing general anesthesia",
+    "date": "2026",
+    "type": "Professional guidance",
+    "url": "https://wfsahq.org/wp-content/uploads/WFSA-Statement-on-Adverse-Neurological-Outcomes-in-Paediatric-and-Young-Adult-Patients-Undergoing-General-Anaesthesia.pdf",
+    "summary": "Global statement; relevant maternal family history can matter regardless of stated ancestry."
+  },
+  {
+    "id": 15,
+    "organization": "SACH",
+    "title": "Consideraciones clínicas frente a una variante genética infrecuente",
+    "date": "25 Feb 2026",
+    "type": "Professional guidance",
+    "url": "https://www.sachile.cl/noticias/consideraciones-sach-sobre-variante-genetica-rara-ligada-a-complicaciones-neurologicas-graves-tras-anestesia.html",
+    "summary": "Chilean society guidance, in Spanish, emphasizing evolving evidence."
+  },
+  {
+    "id": 16,
+    "organization": "SEFF",
+    "title": "Estudio farmacogenético mitocondrial previo a anestesia general",
+    "date": "27 Apr 2026",
+    "type": "Professional guidance",
+    "url": "https://seff.es/alerta-respaldada-por-la-seff-posible-riesgo-con-anestesicos-halogenados-en-pacientes-con-ascendencia-venezolana-materna-2/",
+    "summary": "Spanish pharmacogenetics society supports considering targeted testing with specialist input."
+  },
+  {
+    "id": 17,
+    "organization": "APSF",
+    "title": "Perioperative Practices for Patients of Venezuelan Ancestry",
+    "date": "2026",
+    "type": "Professional guidance",
+    "url": "https://www.apsf.org/article/perioperative-practices-for-patients-of-venezuelan-ancestry/",
+    "summary": "Patient safety commentary and context; prior uncomplicated anesthetics do not reliably rule out risk."
+  },
+  {
+    "id": 18,
+    "organization": "ASA — Made for This Moment",
+    "title": "Venezuelan Lineage and Rare Anesthesia Risk",
+    "date": "2026",
+    "type": "Patient resource",
+    "url": "https://madeforthismoment.asahq.org/preparing-for-surgery/risks/venezuelan-lineage-and-rare-anesthesia-risk/",
+    "summary": "Patient-facing explanation of why a maternal family history may be important before anesthesia."
+  },
+  {
+    "id": 19,
+    "organization": "ClinGen",
+    "title": "MT-ND4–primary mitochondrial disease: gene-disease validity",
+    "date": "6 Mar 2023",
+    "type": "Variant database",
+    "url": "https://search.clinicalgenome.org/CCID:005458",
+    "summary": "Definitive gene-disease relationship, including Leigh spectrum; distinct from classification of individual variants for drug response."
+  },
+  {
+    "id": 20,
+    "organization": "McCormick et al. / ClinGen",
+    "title": "Specifications for mitochondrial DNA variant interpretation",
+    "date": "2020",
+    "type": "Variant database",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7717623/",
+    "summary": "Mitochondrial-specific interpretation framework; heteroplasmy, tissue and haplogroup context."
+  },
+  {
+    "id": 21,
+    "organization": "GeneReviews",
+    "title": "Leber hereditary optic neuropathy",
+    "date": "2021 update",
+    "type": "Disease reference",
+    "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK1174/",
+    "summary": "Clinical features, reduced penetrance, inheritance and management of LHON."
+  },
+  {
+    "id": 22,
+    "organization": "European Medicines Agency",
+    "title": "Raxone (idebenone) — EU assessment",
+    "date": "2015 onward",
+    "type": "Regulatory alert",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/raxone",
+    "summary": "EU authorization for LHON-related visual impairment, separate from pharmacogenetic anesthetic risk."
+  },
+  {
+    "id": 23,
+    "organization": "European Medicines Agency",
+    "title": "Lumevoq (lenadogene nolparvovec) — withdrawn application",
+    "date": "20 Apr 2023",
+    "type": "Regulatory alert",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/lumevoq",
+    "summary": "Marketing authorization application withdrawn."
+  },
+  {
+    "id": 24,
+    "organization": "RESTORE study",
+    "title": "Five-Year Outcomes of Lenadogene Nolparvovec Gene Therapy in LHON",
+    "date": "2025",
+    "type": "Clinical & laboratory study",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39699886/",
+    "summary": "Long-term bilateral improvement from nadir; comparison with sham fellow eye was not significant."
+  },
+  {
+    "id": 25,
+    "organization": "Nature Communications",
+    "title": "In vivo mitochondrial base editing restores genotype and visual function in a mouse model of LHON",
+    "date": "2025",
+    "type": "Clinical & laboratory study",
+    "url": "https://www.nature.com/articles/s41467-025-66600-3",
+    "summary": "Proof of concept in cells and mice, not established human treatment."
+  },
+  {
+    "id": 26,
+    "organization": "Journal of Clinical Anesthesia",
+    "title": "Inhaled anesthetics and severe neurologic complications in MT-ND4 m.11232T>C carriers: systematic review",
+    "date": "2026",
+    "type": "Evidence synthesis",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0952818026002540",
+    "summary": "Synthesis of evolving clinical reports; overlap and missing denominators preclude a reliable incidence estimate."
+  },
+  {
+    "id": 27,
+    "organization": "Anesthesiology",
+    "title": "Ancient Mitochondrial Genetic Variant, Modern-day Pandora’s Box",
+    "date": "2026",
+    "type": "Evidence synthesis",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13273736/",
+    "summary": "Editorial discussion of case reports and pharmacogenetic hypothesis."
+  },
+  {
+    "id": 28,
+    "organization": "MitImpact",
+    "title": "m.11232T>C variant annotation",
+    "date": "2026",
+    "type": "Variant database",
+    "url": "https://mitimpact.mcb2lab.org/search_allele/11232/T%3EC",
+    "summary": "Population database observations and annotations; database entries do not establish individual risk."
+  },
+  {
+    "id": 29,
+    "organization": "NCBI ClinVar",
+    "title": "ClinVar database",
+    "date": "Ongoing",
+    "type": "Variant database",
+    "url": "https://www.ncbi.nlm.nih.gov/clinvar/",
+    "summary": "Source for user-supplied export; aggregate classifications can change."
+  },
+  {
+    "id": 30,
+    "organization": "Variantyx",
+    "title": "Precision Anesthesia Analysis — laboratory test description",
+    "date": "2026",
+    "type": "Diagnostics research",
+    "url": "https://www.variantyx.com/products-services/rare-disorder-genetics/other-targeted-analyses/genomic-unity-precision-anesthesia-analysis/",
+    "summary": "Example of a laboratory-described test including this variant and heteroplasmy; not an endorsement or assurance of availability."
+  },
+  {
+    "id": 31,
+    "organization": "Chiesi Rare Diseases",
+    "title": "Notice of FDA Complete Response Letter for idebenone in LHON",
+    "date": "5 Mar 2026",
+    "type": "Regulatory alert",
+    "url": "https://chiesirarediseases.com/media/20260305-fda-issues-a-complete-response-letter-crl-regarding-the-nda-for-idebenone-for-leber-hereditary-optic-neuropathy-lhon",
+    "summary": "Manufacturer communication: FDA requested additional clinical data; not US approval."
+  },
+  {
+    "id": 32,
+    "organization": "Revista Española de Anestesiología y Reanimación",
+    "title": "Practice recommendations for severe adverse events in patients of Venezuelan ancestry",
+    "date": "2026",
+    "type": "Professional guidance",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2341192926001770",
+    "summary": "Published guidance emphasizes individualized decisions and resource availability."
+  }
+]
